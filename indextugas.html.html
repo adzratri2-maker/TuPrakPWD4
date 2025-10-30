@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profil Rony Parulian - Latihan Back-to-Top</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.8;
+      color: #222;
+      background-color: #fafafa;
+      padding: 40px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      padding: 16px 40px;
+      border-bottom: 1px solid #ddd;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      z-index: 10;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 8px;
+      color: #1e40af;
+    }
+
+    p.lead {
+      color: #555;
+      margin-bottom: 24px;
+    }
+
+    main {
+      margin-top: 30px;
+    }
+
+    h2 {
+      color: #1e40af;
+      margin-bottom: 16px;
+      font-size: 1.4rem;
+    }
+
+    .content p {
+      margin-bottom: 16px;
+      max-width: 850px;
+      text-align: justify;
+    }
+
+    .biodata {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .biodata strong {
+      color: #1e3a8a;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 16px;
+    }
+
+    /* Tombol back-to-top */
+    .back-to-top {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      background: linear-gradient(180deg,#3b82f6,#1e40af);
+      color: white;
+      border: none;
+      box-shadow: 0 6px 18px rgba(16,24,40,0.2);
+      cursor: pointer;
+      transition: opacity 200ms ease, transform 150ms ease;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    .back-to-top.visible {
+      opacity: 0.3;
+      pointer-events: auto;
+    }
+
+    .back-to-top.visible:hover {
+      opacity: 1;
+      transform: translateY(-4px);
+    }
+
+    .back-to-top svg {
+      width: 22px;
+      height: 22px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Latihan: Tombol Kembali ke Atas</h1>
+    <p class="lead">Scroll ke bawah lebih dari 500px → tombol akan muncul di kanan bawah. Klik untuk kembali ke top page (smooth).</p>
+  </header>
+
+  <main class="content" id="mainContent">
+    <section>
+      <h2>Profil Rony Parulian</h2>
+
+      <div class="biodata">
+        <p><strong>Nama Panggung:</strong> Rony Parulian</p>
+        <p><strong>Nama Lahir:</strong> Rony Parulian Nainggolan</p>
+        <p><strong>Tempat, Tanggal Lahir:</strong> Pematangsiantar, Sumatera Utara, 9 Juni 2001</p>
+        <p><strong>Pekerjaan:</strong> Penyanyi</p>
+        <p><strong>Tahun Aktif:</strong> 2022–sekarang</p>
+        <p><strong>Perusahaan:</strong> Star Media Nusantara, Universal Music Indonesia</p>
+        <p><strong>Instagram:</strong> @ronyparulian__</p>
+      </div>
+
+      <p>Rony Parulian adalah seorang penyanyi asal Indonesia yang dikenal melalui penampilannya di ajang pencarian bakat. Ia memiliki karakter suara khas dan pembawaan lagu yang penuh perasaan.</p>
+
+      <p>Sejak kecil, Rony sudah menunjukkan minat besar pada dunia musik. Ia mulai aktif mengikuti berbagai kompetisi dan acara musik di daerahnya, hingga akhirnya dikenal luas setelah tampil di televisi nasional.</p>
+
+      <p>Selain bernyanyi, Rony juga sering membawakan lagu-lagu pop dan rohani yang menyentuh hati pendengarnya. Sikapnya yang rendah hati dan dekat dengan penggemar membuatnya memiliki banyak pendukung setia.</p>
+
+      <p>Beberapa karya yang populer dibawakan Rony antara lain:</p>
+      <ul>
+        <li><strong>Mengapa</strong> (2023)</li>
+        <li><strong>Sepenuh Hati</strong> (2024) — kolaborasi dengan Andi Rianto</li>
+        <li><strong>Angin Rindu</strong> (2024)</li>
+        <li><strong>Tak Ada Ujungnya</strong> (2024)</li>
+      </ul>
+
+      <p>Rony pernah menjadi kontestan <strong>Indonesian Idol Musim ke-12</strong> dan berhasil menjadi juara ketiga. Ia dikenal memiliki ciri khas unik dalam bernyanyi, yaitu suara sengaunya yang kuat pada nada-nada tinggi hingga dijuluki “Rocker Masa Kini”.</p>
+
+      <p>Selain itu, ia aktif tampil di berbagai acara TV seperti <em>Dahsyatnya Awards, Tonight Show, Silet Awards,</em> dan lain-lain.</p>
+
+      <p>Fakta menarik tentang Rony Parulian:</p>
+      <ul>
+        <li>Anak ketiga dari empat bersaudara</li>
+        <li>Menempuh pendidikan di Universitas Negeri Jakarta, jurusan Pendidikan Seni Musik</li>
+        <li>Pernah mengikuti Idola Cilik musim ke-4</li>
+        <li>Makanan favoritnya adalah <em>naniura</em>, kuliner khas Batak</li>
+        <li>Dikenal lucu, usil, dan humoris</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Tombol back-to-top -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas" title="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+      <path d="M6 15l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script>
+    (function() {
+      const btn = document.getElementById('backToTop');
+      const showAfter = 500;
+
+      function checkScroll() {
+        if (window.scrollY > showAfter) {
+          btn.classList.add('visible');
+        } else {
+          btn.classList.remove('visible');
+        }
+      }
+
+      window.addEventListener('scroll', checkScroll, { passive: true });
+      window.addEventListener('load', checkScroll);
+
+      btn.addEventListener('click', function() {
+        document.querySelector('header').focus?.();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.querySelector('header').setAttribute('tabindex', '-1');
+    })();
+  </script>
+</body>
+</html>
